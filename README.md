@@ -1,36 +1,67 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+👑 CinderRank: Master Your Online Reputation. Dominate Your Market.
+CinderRank is the definitive, all-in-one dashboard designed for local businesses ready to stop guessing and start dominating. Stop scrambling between platforms and start building trust with AI-powered precision.
 
-## Getting Started
+We don't just track reviews—we actively manage, optimize, and amplify your brand's digital presence from a single, modern, high-performance interface.
 
-First, run the development server:
+✨ The Power of CinderRank (Why You Need This)
+CinderRank solves the chaos of review management by centralizing power and automating effort.
 
-```bash
+🧠 AI Reply Engine:
+Instantly generate flawless, context-aware, and perfectly toned responses to any review. Stop drafting, start deploying.
+
+🔄 Workflow Mastery:
+Visually manage every review from initial ingestion to final reply using a streamlined, intuitive system. Know exactly what needs attention now.
+
+📈 Local Optimization Focus:
+Built specifically to understand local SEO and ranking algorithms, helping you climb search results faster than the competition.
+
+🎨 Developer-Grade UI:
+A beautiful, modular component system ensuring a flawless, responsive, and scalable user experience.
+
+🌐 Unified Management:
+Centralize reviews from all sources onto one clean, powerful dashboard.
+
+💻 Technology Stack (Built to Perform)
+We leverage a modern, high-performance stack designed for speed and reliability.
+
+Icon	Component	Technology	Key Benefit
+🚀	Framework	Next.js	Superior performance and SEO readiness via SSR.
+🛡️	Language	TypeScript	Type safety ensures robust, maintainable code.
+🎨	Styling	CSS / JavaScript	Clean, flexible, and modular design implementation.
+📍	Focus	Local Reputation	Architecture tailored for maximum business impact.
+🛣️ Development Status & Roadmap
+🔥 STATUS: Active Development. We have already perfected the AI reply core and foundational UI components!
+
+🎯 Current Focus: AI Reply Generation & Base Component Library
+🗺️ Future Goals:
+
+[In-Progress] Review Ingestion Pipeline: Full, reliable automation for capturing reviews from various sources.
+[Near Term] Advanced Intelligence: Implementing local ranking scores and reputation health metrics.
+[Ongoing] AI Enhancement: Further refining AI response quality, tone control, and personalization.
+[Goal] Production Deployment: Final configuration, optimization, and scale-up readiness.
+🚀 Getting Started (Run It Locally)
+It's quick and easy. Follow these simple steps:
+
+📜 Prerequisites
+Node.js (LTS recommended)
+npm (Node Package Manager)
+📥 Installation
+bash
+
+npm install
+▶️ Execution
+bash
+
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+🔗 Go live: Visit http://localhost:3000 and start transforming your reputation!
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+🧱 Project Structure
+src/: The core application source code (pages, components, utilities, logic).
+public/: Static assets (images, fonts, favicon) accessible at the root.
+📜 License
+[Add your preferred license here (e.g., MIT License)]
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Gemma-4-E4B-Uncensored-HauhauCS-Aggressive-Q5_K_P.gguf
+Reading
+Generation
