@@ -4,7 +4,7 @@ import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Textarea } from "@/components/ui/textarea";
-import { Loader2, Sparkles, Copy, Check } from "lucide-react";
+import { Loader2, Sparkles, Copy, Check, MessageCircle } from "lucide-react";
 
 interface ReviewReplyGeneratorProps {
   businessName: string;
@@ -110,5 +110,3 @@ export function ReviewReplyGenerator({ businessName, services }: ReviewReplyGene
   );
 }
 
-// I need to import MessageCircle, so I'll add it.
-import { MessageCircle } from "lucide-react";

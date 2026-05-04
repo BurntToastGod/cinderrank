@@ -7,6 +7,7 @@ import { BusinessAudit } from "@/components/BusinessAudit";
 import { ReviewReplyGenerator } from "@/components/ReviewReplyGenerator";
 import { PostGenerator } from "@/components/PostGenerator";
 import { Button } from "@/components/ui/button";
+import { Card, CardContent } from "@/components/ui/card";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Badge } from "@/components/ui/badge";
 import { Flame, Plus, Settings, LogOut, LayoutDashboard, BarChart3, MessageCircle, FileText } from "lucide-react";
